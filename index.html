@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Felipe Méndez, Data Scientist</title>
+<meta name="claude:search" content="Personal portfolio site of a data scientist and software engineer. Visitors read short summaries of projects, experience and skills, and can try a small Formula 1 pit-stop simulator. Dark, compact blocks with one blue accent and a fan of simulated futures. Also known as a personal website or online resume.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Felipe Méndez is a data scientist and software engineer in Lausanne, Switzerland. Core developer of Sophia, and author of research on reinforcement learning for Formula 1 pit-stop strategy.">
+<meta name="author" content="Felipe Méndez">
+<meta name="theme-color" content="#0b0e14">
+<link rel="canonical" href="https://felipe-mendezp.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Felipe Méndez, Data Scientist and Software Engineer">
+<meta property="og:description" content="Core developer of Sophia at CIO Invest. Research on reinforcement learning for Formula 1 strategy.">
+<meta property="og:url" content="https://felipe-mendezp.github.io/">
+<meta property="og:image" content="https://felipe-mendezp.github.io/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a0d14'/%3E%3Cpath d='M4 17h9M13 17q8 0 15-10M13 17q8 0 15 0M13 17q8 0 15 9' fill='none' stroke='%238ab4ff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Felipe Méndez","jobTitle":"Data Scientist","url":"https://felipe-mendezp.github.io/","email":"mailto:felipea.mendezp@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Lausanne","addressCountry":"CH"},"worksFor":{"@type":"Organization","name":"CIO Invest","url":"https://cioinvest.com/"},"alumniOf":{"@type":"CollegeOrUniversity","name":"University of Chile"},"knowsLanguage":["es","en","fr"],"knowsAbout":["Data science","Machine learning","Deep reinforcement learning","Mathematical optimization","LLM applications","Software engineering"],"sameAs":["https://www.linkedin.com/in/felipe-mendez-p/","https://github.com/Felipe-mendezp","https://arxiv.org/abs/2611.26909"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0b0e14;--pan:#11151d;--line:#232a37;--ink:#e8ecf4;--mute:#98a3b7;--blue:#8ab4ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.55 Geist,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,dl,dd{margin:0}
+h1{font-size:clamp(27px,3vw,36px);font-weight:600;letter-spacing:-.03em;line-height:1.12;text-wrap:balance}
+h2{font-size:15px;font-weight:500;color:var(--mute)}
+h3{font-size:18px;font-weight:600;letter-spacing:-.015em;line-height:1.3}
+p{max-width:62ch;text-wrap:pretty}
+a{color:var(--ink);text-decoration-color:#566179;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:var(--blue);text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:3px}
+.w{max-width:1080px;margin:auto;padding-inline:max(16px,2.4vw);display:grid;gap:12px;padding-bottom:28px}
+header{display:flex;justify-content:space-between;align-items:center;min-height:60px}
+header>a{font-weight:600;text-decoration:none}
+nav{display:flex;gap:22px}nav a{color:var(--mute);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.p{background:var(--pan);border:1px solid var(--line);border-radius:10px;padding:clamp(18px,2.2vw,26px)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);padding:0;overflow:clip}
+.me{padding:clamp(20px,2.6vw,32px);display:grid;gap:16px;align-content:center}
+.id{display:flex;align-items:center;gap:13px;font-weight:500}.id img{width:52px;height:52px;border-radius:50%}
+.me>p{color:#c2cad9;font-size:16.5px}
+.lk{display:flex;flex-wrap:wrap;gap:0 20px}.lk a{min-height:44px;display:inline-flex;align-items:center}
+.btns{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:4px}
+.b{font:500 15.5px/1 Geist,sans-serif;display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 17px;border:1px solid #3a455c;border-radius:7px;background:none;color:var(--ink);text-decoration:none;cursor:pointer;transition:background .15s,border-color .15s}
+.b:hover{border-color:var(--blue);color:var(--ink)}.b.f{background:var(--blue);border-color:var(--blue);color:#0b0e14}.b.f:hover{background:#b0ccff;color:#0b0e14}
+.b svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.viz{display:grid;grid-template-rows:minmax(0,1fr) auto;min-height:330px}
+#fan{width:100%;height:100%;display:block;touch-action:pan-y;cursor:crosshair}
+.viz p,.note{font-size:13.5px;line-height:1.45;color:var(--mute)}.viz p{padding:0 20px 14px}
+.facts{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 28px;padding-block:14px}
+.facts dt{font-size:13.5px;color:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:20px clamp(24px,4vw,48px)}
+.t{display:grid;gap:12px;align-content:start}.t p{color:#c2cad9}.t .note{color:var(--mute)}
+.d{display:grid;grid-template-columns:58px minmax(0,1fr);gap:7px 16px;align-content:start}.d dt{color:var(--mute)}
+h2.g{margin:16px 0 -2px}
+.ctl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 24px;align-items:center;margin-bottom:8px}
+.ctl label{display:flex;justify-content:space-between;gap:10px}
+.ctl .ck{justify-content:flex-start;align-items:center;min-height:44px;cursor:pointer}
+.ck input{width:17px;height:17px;margin:0;accent-color:var(--blue)}
+input[type=range]{width:100%;height:28px;margin:0;display:block;accent-color:var(--blue)}
+output{font-variant-numeric:tabular-nums}
+.act{display:grid;grid-template-columns:66px minmax(0,1fr) 34px;gap:14px;align-items:end;padding-block:4px;color:var(--mute);--c:#46526a}
+.act.best{color:var(--ink);--c:var(--blue)}
+.act b{font-weight:500;line-height:1.1}.act strong{font-weight:600;line-height:1.1;text-align:right;font-variant-numeric:tabular-nums}
+.h{display:grid;grid-template-columns:repeat(20,1fr);gap:2px;height:28px;align-items:end;border-bottom:1px solid #35405a}
+.h i{height:100%;background:var(--c);transform-origin:bottom;transform:scaleY(0);transition:transform .35s cubic-bezier(.2,.8,.2,1),background .2s}
+.ax{display:flex;justify-content:space-between;margin:4px 48px 10px 80px;font-size:13px;color:var(--mute)}
+.job{display:grid;grid-template-columns:148px minmax(0,1fr);gap:2px 18px;padding-block:13px;border-top:1px solid var(--line)}
+.job:first-of-type{border:0;padding-top:0}.job:last-child{padding-bottom:0}
+.job>span{color:var(--mute);font-size:14.5px;padding-top:1px}.job h3{font-size:16px}.job p{color:#c2cad9}
+.low{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:12px}
+.low>div+div .job{grid-template-columns:104px minmax(0,1fr)}
+.low{gap:32px clamp(24px,4vw,48px)}.low>div{display:grid;gap:16px;align-content:start}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:14px 24px;margin-top:12px}.sk dt{color:var(--mute);font-size:14px}
+footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 28px}
+@media(max-width:820px){.top,.two,.low{grid-template-columns:minmax(0,1fr)}.viz{min-height:0;grid-template-rows:220px auto}.me{padding-bottom:6px}.facts{display:grid;grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.low>div+div .job{grid-template-columns:minmax(0,1fr)}nav{gap:16px}.job{grid-template-columns:minmax(0,1fr)}.ctl{grid-template-columns:minmax(0,1fr)}.act{gap:10px}.ax{margin:4px 44px 10px 76px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="w" id="top">
+<header><a href="#top">Felipe Méndez</a><nav aria-label="Sections"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></header>
+<main style="display:grid;gap:12px">
+<section class="p top" aria-label="About">
+<div class="me"><div class="id"><img src="portrait.jpg" width="52" height="52" alt="Portrait of Felipe Méndez"><span>Felipe Méndez</span></div>
+<h1>Data scientist and software engineer</h1>
+<p>I develop Sophia, a portfolio platform for private markets, at CIO Invest. My research applies reinforcement learning to Formula 1 pit-stop strategy.</p>
+<div class="btns"><a class="b f" href="mailto:felipea.mendezp@gmail.com"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2.5 4.5h15v11h-15zM3 5l7 6 7-6"/></svg>Email me</a>
+<a class="b" href="CV_Mendez_Felipe.pdf" download><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M6 9.5l4 4 4-4M3.5 17h13"/></svg>Download CV</a></div>
+<div class="lk" style="margin-top:-8px"><a href="https://www.linkedin.com/in/felipe-mendez-p/">LinkedIn</a><a href="https://github.com/Felipe-mendezp">GitHub</a><a href="https://arxiv.org/abs/2611.26909">arXiv</a></div></div>
+<div class="viz"><canvas id="fan" role="img" aria-label="One known path that fans out into many simulated futures after a decision point"></canvas><p>170 simulated futures from one decision. Move across to shift it.</p></div>
+</section>
+<dl class="p facts"><div><dt>Location</dt><dd>Lausanne, Switzerland</dd></div><div><dt>Work permit</dt><dd>Swiss B permit</dd></div><div><dt>Degree</dt><dd>MSc Data Science</dd></div><div><dt>Languages</dt><dd>Spanish, English (C1), French (A2)</dd></div></dl>
+
+<h2 class="g" id="projects">Projects</h2>
+<article class="p two"><div class="t"><h3><a href="https://sophia.solutions">Sophia</a></h3>
+<p>A SaaS platform for managing alternative assets. I built core modules end to end, the LLM pipeline that extracts data from fund documents, and the time-series models that project fund cash flows and pacing.</p></div>
+<dl class="d"><dt>Role</dt><dd>Core developer, team of three engineers</dd><dt>Use</dt><dd>4 client firms, 20+ active users and over US$3B in assets. My forecasting models run in production and inform manager selection and quarterly investment committees.</dd><dt>Result</dt><dd>500+ private equity documents converted to validated data. Extraction time per document fell from hours to seconds.</dd><dt>Stack</dt><dd>Python, Django REST Framework, React, Next.js, TypeScript, PostgreSQL, Docker, Google Cloud Run</dd></dl></article>
+
+<article class="p two" id="f1"><div class="t"><h3><a href="https://arxiv.org/abs/2611.26909">Formula 1 pit-stop strategy</a></h3>
+<p>A race simulator calibrated on 2021 to 2024 data, used to compare five deep reinforcement learning algorithms with an exact optimization model.</p>
+<dl class="d"><dt>Role</dt><dd>Equal-contribution author, with Charles Thraves, University of Chile</dd><dt>Result</dt><dd>In replays of eight 2024 races, the PPO agent finished 0.66 places ahead of the drivers’ actual strategies and 0.49 ahead of the optimization model, on average.</dd><dt>Open</dt><dd>Code, data and trained models are public, and the paper’s figures can be reproduced on a laptop.</dd><dt>Stack</dt><dd>Python, Stable-Baselines3, Gurobi, FastF1, OpenF1</dd></dl>
+<div class="lk"><a href="https://arxiv.org/abs/2611.26909">Paper</a><a href="https://github.com/Felipe-mendezp/f1-pit-stop-drl">Code</a><a href="https://doi.org/10.5281/zenodo.24760591">Data and models</a></div></div>
+<div aria-label="Pit-stop simulator" role="group"><div class="ctl"><div><label for="lap"><span>8th, on medium tyres</span><output id="lapn" for="lap"></output></label><input type="range" id="lap" aria-label="Current lap" min="6" max="46" value="22"></div><label class="ck" for="sc"><input type="checkbox" id="sc">Safety car</label></div>
+<div id="acts"></div><div class="ax" aria-hidden="true"><span>1st</span><span>Finish</span><span>20th</span></div>
+<p id="sy" aria-live="polite"></p><p class="note" style="margin-top:4px">Average finish over 500 simulated races per option. Simplified demo with example values, not the paper’s model.</p></div></article>
+
+<section class="p low" id="experience" style="margin-top:16px"><div><h2>Experience</h2><div>
+<div class="job"><span>Apr 2025 to present</span><div><h3>Data Scientist, <a href="https://cioinvest.com/">CIO Invest</a></h3><p>Applied AI and product engineering on Sophia: forecasting, LLM extraction, Public Market Equivalent (PME) and benchmarking analytics, and full-stack modules. Remote.</p></div></div>
+<div class="job"><span>2024 to 2026</span><div><h3>Research Assistant, University of Chile</h3><p>Deep reinforcement learning and optimization, in a nationally funded project (ANID Fondecyt).</p></div></div>
+<div class="job"><span>Dec 2022 to Feb 2023</span><div><h3>Quantitative Analyst Intern, <a href="https://chile.larrainvial.com/">LarrainVial</a></h3><p>NLP sentiment analysis on alternative data for portfolio decisions.</p></div></div>
+<div class="job"><span>Jan to Feb 2022</span><div><h3>Financial Risk Analyst Intern, <a href="https://www.bci.cl">BCI Bank</a></h3><p>Stochastic models of USD/CLP exchange rate scenarios.</p></div></div></div>
+</div><div><h2>Education, University of Chile</h2><div>
+<div class="job"><span>2023 to 2024</span><div><h3>MSc in Data Science</h3><p>Graduation grade 7.0/7.0.</p></div></div>
+<div class="job"><span>2018 to 2024</span><div><h3>BSc and Professional Degree in Industrial Engineering</h3><p>Graduation grade 7.0/7.0. Top 10% of cohort, 2021 to 2024. Teaching assistant in two courses.</p></div></div></div></div></section>
+<section class="p" id="skills"><h2>Skills</h2><dl class="sk">
+<div><dt>Machine learning and AI</dt><dd>Time-series forecasting, LLM pipelines, structured data extraction, NLP, deep reinforcement learning, Scikit-learn, Stable-Baselines3</dd></div>
+<div><dt>Software</dt><dd>Python, SQL, R, TypeScript, JavaScript, Django REST Framework, React, Next.js, Git</dd></div>
+<div><dt>Cloud and delivery</dt><dd>GCP (Cloud Run), Docker, CI/CD, automated testing, monitoring</dd></div>
+<div><dt>Data</dt><dd>PostgreSQL, MongoDB, ETL, Pandas, Polars, PySpark, Power BI, Excel</dd></div>
+<div><dt>Quantitative methods</dt><dd>Mathematical optimization (Gurobi), stochastic simulation, discrete choice models</dd></div></dl></section>
+</main>
+<footer class="p" id="contact"><h2>Contact</h2><div class="lk"><a href="mailto:felipea.mendezp@gmail.com">felipea.mendezp@gmail.com</a><a href="https://www.linkedin.com/in/felipe-mendez-p/">LinkedIn</a><a href="https://github.com/Felipe-mendezp">GitHub</a></div></footer>
+</div>
+
+<script>
+{
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const seeded=s=>()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+
+// First screen: one known path, then many simulated futures
+const cv=$('fan'),cx=cv.getContext('2d'),R=seeded(11),bell=()=>(R()+R()+R()+R()-2)*1.15;
+const F=[...Array(170)].map(()=>({m:bell(),a:bell()*.5,b:bell()*.3,p:R()*6.3,q:R()*6.3})).sort((a,b)=>a.m-b.m);
+const past=u=>.55+.045*Math.sin(u*9)+.022*Math.sin(u*23+1);
+const off=(f,v)=>f.m*.3*Math.pow(v,1.25)+Math.min(1,v*4)*v*(.13*f.a*Math.sin(v*5+f.p)-.13*f.a*Math.sin(f.p)+.08*f.b*Math.sin(v*11+f.q)-.08*f.b*Math.sin(f.q));
+const tone=k=>{const a=[52,86,214],b=[128,178,255],c=[214,240,255],[x,y,t]=k<.5?[a,b,k*2]:[b,c,k*2-1];return x.map((n,i)=>Math.round(n+(y[i]-n)*t)).join()};
+let W=0,H=0,cut=.3,aim=.3,grow=calm?1:0,raf=0,t0=0;
+const paint=()=>{
+  cx.clearRect(0,0,W,H);
+  const y0=past(cut),X=u=>u*W,end=.9;
+  F.forEach((f,i)=>{
+    // higher outcome, lighter line
+    cx.strokeStyle=`rgba(${tone(1-i/F.length)},${i%9===0?.85:.3})`;cx.lineWidth=i%9===0?1.4:.9;cx.beginPath();
+    for(let s=0;s<=60;s++){const v=s/60*grow,u=cut+v*(end-cut),y=(y0+off(f,v*(end-cut)/.6))*H;s?cx.lineTo(X(u),y):cx.moveTo(X(u),y)}
+    cx.stroke()});
+  // where the futures land
+  if(grow>.98){const n=30,bin=Array(n).fill(0);F.forEach(f=>{const y=y0+off(f,(end-cut)/.6),k=Math.floor(y*n);if(k>=0&&k<n)bin[k]++});
+    const m=Math.max(...bin);bin.forEach((c,k)=>{if(!c)return;cx.fillStyle=`rgba(${tone(1-k/n)},.9)`;cx.fillRect(end*W+10,k/n*H+1,c/m*(W*(1-end)-22),H/n-2)})}
+  cx.strokeStyle='#fff';cx.lineWidth=2.4;cx.beginPath();for(let s=0;s<=50;s++){const u=s/50*cut;s?cx.lineTo(X(u),past(u)*H):cx.moveTo(0,past(0)*H)}cx.stroke();
+  const g=cx.createLinearGradient(0,0,W*.16,0);g.addColorStop(0,'#11151d');g.addColorStop(1,'#11151d00');cx.fillStyle=g;cx.fillRect(0,0,W*.16,H);
+  cx.fillStyle='#11151d';cx.strokeStyle='#fff';cx.lineWidth=3;cx.beginPath();cx.arc(X(cut),y0*H,7,0,7);cx.fill();cx.stroke()};
+const tick=t=>{if(!t0)t0=t;const k=Math.min(1,(t-t0)/2200);if(!calm)grow=1-Math.pow(1-k,3);
+  cut+=calm?aim-cut:(aim-cut)*.14;paint();
+  raf=(k<1&&!calm)||Math.abs(aim-cut)>.0008?requestAnimationFrame(tick):0};
+const wake=()=>{if(!raf)raf=requestAnimationFrame(tick)};
+const fit=new ResizeObserver(()=>{const d=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);paint();wake()});fit.observe(cv);
+cv.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();aim=Math.max(.18,Math.min(.72,(e.clientX-r.left)/r.width));wake()});
+cv.addEventListener('pointerleave',()=>{aim=.3;wake()});
+
+// Toy pit-stop model. All values are illustrative, not the ones in the paper.
+const N=57,RUNS=500,START=8,LOSS=22,SAFETY_LOSS=11;
+const T={S:{n:'Soft',base:0,deg:.11,life:17},M:{n:'Medium',base:.45,deg:.062,life:27},H:{n:'Hard',base:.9,deg:.036,life:40}};
+const cum={};
+for(const k in T){const t=T[k];cum[k]=[0];for(let a=0;a<2*N;a++)cum[k].push(cum[k][a]+t.base+t.deg*a+.02*Math.max(0,a-t.life)**2)}
+const stint=(k,age,n)=>cum[k][age+n]-cum[k][age];
+// Fastest way home on tyre k. "need" means the two-compound rule is still open.
+// "wait" is how many laps must pass before the next stop.
+const plan=(k,age,left,need,wait=1)=>{
+  let best={t:need?Infinity:stint(k,age,left),stops:0};
+  for(let i=wait;i<left;i++)for(const b in T){
+    const r=left-i,head=stint(k,age,i)+LOSS,ok=!need||b!=='M';
+    if(ok){const t=head+stint(b,0,r);if(t<best.t)best={t,stops:1}}
+    for(let j=4;j<r;j+=3)for(const d in T){
+      if(!ok&&d==='M')continue;
+      const t=head+stint(b,0,j)+LOSS+stint(d,0,r-j);if(t<best.t)best={t,stops:2}}
+  }
+  return best};
+const rng=s=>()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const norm=r=>Math.sqrt(-2*Math.log(1-r()))*Math.cos(6.283185*r());
+const simulate=(lap,sc)=>{
+  const left=N-lap,loss=sc?SAFETY_LOSS:LOSS;
+  const box=k=>{const p=plan(k,0,left,k==='M',4);return{t:loss+p.t,stops:p.stops}};
+  const opts=[{k:null,...plan('M',lap,left,true)},...['S','M','H'].map(k=>({k,...box(k)}))];
+  const stay=opts[0],pit=opts.slice(1).reduce((a,b)=>b.t<a.t?b:a);
+  const res=opts.map(()=>Array(21).fill(0)),r=rng(7);
+  for(let n=0;n<RUNS;n++){
+    // A later safety car makes any stop still to come cheaper.
+    const late=r()<.35?(LOSS-SAFETY_LOSS)*r():0,me=norm(r)*6;
+    const rivals=[];
+    for(let i=1;i<=20;i++)if(i!==START){
+      const p=r()<(pit.t<stay.t?.65:.2)?pit:stay;
+      rivals.push((i-START)*2.4+(i-START)*.5+p.t-(p.stops?late:0)+norm(r)*7)}
+    opts.forEach((o,j)=>{const t=o.t-(o.stops?late:0)+me;res[j][1+rivals.filter(x=>x<t).length]++})}
+  return opts.map((o,j)=>({k:o.k,h:res[j].slice(1),avg:res[j].reduce((s,c,p)=>s+c*p,0)/RUNS}))};
+
+
+$('acts').innerHTML=['Stay out','Soft','Medium','Hard'].map(n=>`<div class="act"><b>${n}</b><div class="h" role="img">${'<i></i>'.repeat(20)}</div><strong></strong></div>`).join('');
+const ro=[...$('acts').children];
+const draw=()=>{
+  const lap=+$('lap').value,out=simulate(lap,$('sc').checked),max=Math.max(...out.flatMap(o=>o.h)),so=[...out].sort((a,b)=>a.avg-b.avg),best=so[0],gap=so[1].avg-best.avg;
+  $('lapn').textContent='Lap '+lap+' of 57';
+  out.forEach((o,i)=>{const r=ro[i],h=r.children[1];r.classList.toggle('best',o===best);h.setAttribute('aria-label','Average finish '+o.avg.toFixed(1));o.h.forEach((c,j)=>h.children[j].style.transform=`scaleY(${c/max})`);r.children[2].textContent=o.avg.toFixed(1)});
+  const name=o=>o.k?`pit for ${T[o.k].n.toLowerCase()} tyres`:'stay out';
+  $('sy').textContent=gap<.15?`Too close to call: ${name(best)}, or ${name(so[1])}.`:`Best call: ${name(best)}. It gains ${gap.toFixed(1)} places on the next option.`};
+$('lap').addEventListener('input',draw);$('sc').addEventListener('change',draw);draw();
+}
+</script>
+</body>
+</html>
